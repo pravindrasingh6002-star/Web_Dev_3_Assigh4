@@ -198,7 +198,7 @@ secure-connect-platform/
 ## 7. Lab checklist
 
 - [ ] Install Node.js and MongoDB / configure Atlas
-- [ ] Copy `.env.example` to `.env` and set a strong JWT secret
+- [ ] Copy `.env` and set a strong JWT secret
 - [ ] Run `npm install`
 - [ ] Run `npm start`
 - [ ] Test signup and login
